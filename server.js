@@ -20,8 +20,8 @@ function logLocally(data) {
 
 // Send to Telegram
 async function sendToTelegram(data) {
-    const token = process.env.BOT_TOKEN;
-    const chatId = process.env.CHAT_ID;
+    const token = process.env.9114967251:AAEApPCRpVW1ssaYcyyEpZs7QqbYdt-IGBk;
+    const chatId = process.env.7233269168;
 
     if (!token || !chatId) {
         console.log('[WARNING] Bot token or chat ID not set');
